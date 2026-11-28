@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T10:58:02Z",
- "generated_at_ms": 1795863482009,
+ "generated_at": "2026-11-28T18:49:03Z",
+ "generated_at_ms": 1795891743155,
  "refresh_minutes": 10,
- "runner": "46137545491",
+ "runner": "46177799494",
  "online": 2,
  "total": 7,
  "sources": [
@@ -12,8 +12,8 @@
   {
    "name": "1服",
    "addr": "1.15.122.209:27015",
-   "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c1m2_streets",
+   "server_name": "苹果果的抽象进阶包抗服[进阶包抗]",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,14 +26,14 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1795863426298,
-   "elapsed_ms": 1076
+   "checked_at_ms": 1795891688297,
+   "elapsed_ms": 809
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
    "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c8m4_interior",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1795863427255,
-   "elapsed_ms": 956
+   "checked_at_ms": 1795891689103,
+   "elapsed_ms": 806
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1795863433156,
-   "elapsed_ms": 5901
+   "checked_at_ms": 1795891694309,
+   "elapsed_ms": 5206
   },
   {
    "name": "4服",
@@ -84,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1795863445369,
-   "elapsed_ms": 12213
+   "checked_at_ms": 1795891706521,
+   "elapsed_ms": 12212
   },
   {
    "name": "5服",
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1795863457582,
-   "elapsed_ms": 12213
+   "checked_at_ms": 1795891718732,
+   "elapsed_ms": 12210
   },
   {
    "name": "高抗",
@@ -122,8 +122,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1795863469796,
-   "elapsed_ms": 12213
+   "checked_at_ms": 1795891730945,
+   "elapsed_ms": 12212
   },
   {
    "name": "高抗2",
@@ -141,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1795863482009,
-   "elapsed_ms": 12213
+   "checked_at_ms": 1795891743154,
+   "elapsed_ms": 12209
   }
  ]
 }
