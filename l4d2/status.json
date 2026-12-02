@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T00:00:59Z",
- "generated_at_ms": 1796169659008,
+ "generated_at": "2026-12-02T21:25:29Z",
+ "generated_at_ms": 1796246729702,
  "refresh_minutes": 10,
- "runner": "46774936480",
+ "runner": "46973984959",
  "online": 2,
  "total": 7,
  "sources": [
@@ -15,34 +15,14 @@
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
    "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
-   "ok": true,
-   "source": "rcon",
-   "folder": "left4dead2",
-   "game": "Left 4 Dead 2",
-   "appid": 550,
-   "passworded": false,
-   "ping": null,
-   "vac": null,
-   "players_list": [],
-   "bots": 0,
-   "max_players": 0,
-   "checked_at_ms": 1796169603792,
-   "elapsed_ms": 1041
-  },
-  {
-   "name": "2服",
-   "addr": "1.15.62.95:27015",
-   "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c2m1_highway",
-   "version": "2.2.4.3 10097 secure  (unknown)",
    "players": 4,
    "max_players": 0,
    "players_list": [
     {
-     "name": "Coach"
+     "name": "Ellis"
     },
     {
-     "name": "Ellis"
+     "name": "Coach"
     },
     {
      "name": "Rochelle"
@@ -60,8 +40,28 @@
    "ping": null,
    "vac": null,
    "bots": 0,
-   "checked_at_ms": 1796169604764,
-   "elapsed_ms": 972
+   "checked_at_ms": 1796246674862,
+   "elapsed_ms": 836
+  },
+  {
+   "name": "2服",
+   "addr": "1.15.62.95:27015",
+   "server_name": "抽象进阶包抗服2服[进阶包抗]",
+   "map": "c2m1_highway",
+   "version": "2.2.4.3 10097 secure  (unknown)",
+   "ok": true,
+   "source": "rcon",
+   "folder": "left4dead2",
+   "game": "Left 4 Dead 2",
+   "appid": 550,
+   "passworded": false,
+   "ping": null,
+   "vac": null,
+   "players_list": [],
+   "bots": 0,
+   "max_players": 0,
+   "checked_at_ms": 1796246675699,
+   "elapsed_ms": 836
   },
   {
    "name": "3服",
@@ -79,8 +79,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796169610160,
-   "elapsed_ms": 5395
+   "checked_at_ms": 1796246680853,
+   "elapsed_ms": 5153
   },
   {
    "name": "4服",
@@ -98,7 +98,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796169622372,
+   "checked_at_ms": 1796246693066,
    "elapsed_ms": 12212
   },
   {
@@ -117,7 +117,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796169634585,
+   "checked_at_ms": 1796246705279,
    "elapsed_ms": 12212
   },
   {
@@ -136,7 +136,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796169646798,
+   "checked_at_ms": 1796246717492,
    "elapsed_ms": 12212
   },
   {
@@ -155,8 +155,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796169659008,
-   "elapsed_ms": 12209
+   "checked_at_ms": 1796246729702,
+   "elapsed_ms": 12210
   }
  ]
 }
