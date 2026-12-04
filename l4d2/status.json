@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T10:40:01Z",
- "generated_at_ms": 1796380801048,
+ "generated_at": "2026-12-04T19:28:43Z",
+ "generated_at_ms": 1796412523684,
  "refresh_minutes": 10,
- "runner": "47317908112",
+ "runner": "47408532243",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,7 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c5m1_waterfront",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,31 +26,15 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796380746676,
-   "elapsed_ms": 849
+   "checked_at_ms": 1796412469260,
+   "elapsed_ms": 799
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
-   "server_name": "抽象进阶包抗服2服[进阶包抗]",
+   "server_name": "苹果果的抽象进阶包抗服[进阶包抗]",
    "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
-   "players": 4,
-   "max_players": 0,
-   "players_list": [
-    {
-     "name": "Rochelle"
-    },
-    {
-     "name": "Ellis"
-    },
-    {
-     "name": "Coach"
-    },
-    {
-     "name": "Nick"
-    }
-   ],
    "ok": true,
    "source": "rcon",
    "folder": "left4dead2",
@@ -59,9 +43,11 @@
    "passworded": false,
    "ping": null,
    "vac": null,
+   "players_list": [],
    "bots": 0,
-   "checked_at_ms": 1796380747439,
-   "elapsed_ms": 762
+   "max_players": 0,
+   "checked_at_ms": 1796412470056,
+   "elapsed_ms": 795
   },
   {
    "name": "3服",
@@ -79,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796380752196,
-   "elapsed_ms": 4757
+   "checked_at_ms": 1796412474832,
+   "elapsed_ms": 4776
   },
   {
    "name": "4服",
@@ -98,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796380764409,
+   "checked_at_ms": 1796412487045,
    "elapsed_ms": 12212
   },
   {
@@ -117,7 +103,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796380776622,
+   "checked_at_ms": 1796412499258,
    "elapsed_ms": 12212
   },
   {
@@ -136,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796380788835,
+   "checked_at_ms": 1796412511471,
    "elapsed_ms": 12212
   },
   {
@@ -155,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796380801047,
+   "checked_at_ms": 1796412523684,
    "elapsed_ms": 12212
   }
  ]
