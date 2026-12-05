@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T19:28:43Z",
- "generated_at_ms": 1796412523684,
+ "generated_at": "2026-12-05T02:02:24Z",
+ "generated_at_ms": 1796436144324,
  "refresh_minutes": 10,
- "runner": "47408532243",
+ "runner": "47464981030",
  "online": 2,
  "total": 7,
  "sources": [
@@ -26,13 +26,13 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796412469260,
-   "elapsed_ms": 799
+   "checked_at_ms": 1796436089112,
+   "elapsed_ms": 1723
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
-   "server_name": "苹果果的抽象进阶包抗服[进阶包抗]",
+   "server_name": "抽象进阶包抗服2服[进阶包抗]",
    "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796412470056,
-   "elapsed_ms": 795
+   "checked_at_ms": 1796436090148,
+   "elapsed_ms": 1035
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796412474832,
-   "elapsed_ms": 4776
+   "checked_at_ms": 1796436095472,
+   "elapsed_ms": 5324
   },
   {
    "name": "4服",
@@ -84,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796412487045,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1796436107685,
+   "elapsed_ms": 12213
   },
   {
    "name": "5服",
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796412499258,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1796436119898,
+   "elapsed_ms": 12213
   },
   {
    "name": "高抗",
@@ -122,8 +122,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796412511471,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1796436132112,
+   "elapsed_ms": 12213
   },
   {
    "name": "高抗2",
@@ -141,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796412523684,
+   "checked_at_ms": 1796436144324,
    "elapsed_ms": 12212
   }
  ]
