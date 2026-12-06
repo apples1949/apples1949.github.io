@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T17:29:12Z",
- "generated_at_ms": 1796578152953,
+ "generated_at": "2026-12-06T23:37:46Z",
+ "generated_at_ms": 1796600266958,
  "refresh_minutes": 10,
- "runner": "47679293369",
+ "runner": "47717253536",
  "online": 2,
  "total": 7,
  "sources": [
@@ -26,8 +26,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796578097878,
-   "elapsed_ms": 1902
+   "checked_at_ms": 1796600212077,
+   "elapsed_ms": 758
   },
   {
    "name": "2服",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796578098825,
-   "elapsed_ms": 946
+   "checked_at_ms": 1796600212909,
+   "elapsed_ms": 832
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796578104101,
-   "elapsed_ms": 5276
+   "checked_at_ms": 1796600218111,
+   "elapsed_ms": 5201
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796578116314,
+   "checked_at_ms": 1796600230323,
    "elapsed_ms": 12212
   },
   {
@@ -103,7 +103,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796578128527,
+   "checked_at_ms": 1796600242535,
    "elapsed_ms": 12212
   },
   {
@@ -122,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796578140740,
+   "checked_at_ms": 1796600254748,
    "elapsed_ms": 12212
   },
   {
@@ -141,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796578152953,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1796600266957,
+   "elapsed_ms": 12209
   }
  ]
 }
