@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T04:38:29Z",
- "generated_at_ms": 1796618309016,
+ "generated_at": "2026-12-07T16:20:47Z",
+ "generated_at_ms": 1796660447278,
  "refresh_minutes": 10,
- "runner": "47750573101",
+ "runner": "47865060597",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,7 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c2m2_fairgrounds",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,8 +26,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796618253909,
-   "elapsed_ms": 877
+   "checked_at_ms": 1796660392108,
+   "elapsed_ms": 1079
   },
   {
    "name": "2服",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1796618254879,
-   "elapsed_ms": 970
+   "checked_at_ms": 1796660393143,
+   "elapsed_ms": 1035
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796618260171,
-   "elapsed_ms": 5291
+   "checked_at_ms": 1796660398427,
+   "elapsed_ms": 5283
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796618272384,
+   "checked_at_ms": 1796660410640,
    "elapsed_ms": 12212
   },
   {
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796618284594,
-   "elapsed_ms": 12209
+   "checked_at_ms": 1796660422852,
+   "elapsed_ms": 12211
   },
   {
    "name": "高抗",
@@ -122,8 +122,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796618296803,
-   "elapsed_ms": 12209
+   "checked_at_ms": 1796660435065,
+   "elapsed_ms": 12213
   },
   {
    "name": "高抗2",
@@ -141,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1796618309016,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1796660447278,
+   "elapsed_ms": 12213
   }
  ]
 }
