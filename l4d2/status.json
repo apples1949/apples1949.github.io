@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T05:11:23Z",
- "generated_at_ms": 1797397883614,
+ "generated_at": "2026-12-16T16:08:12Z",
+ "generated_at_ms": 1797437292260,
  "refresh_minutes": 10,
- "runner": "49724163311",
+ "runner": "49841674566",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,7 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c2m1_highway",
+   "map": "c2m3_coaster",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,14 +26,14 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797397827759,
-   "elapsed_ms": 827
+   "checked_at_ms": 1797437236150,
+   "elapsed_ms": 732
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
    "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c7m1_docks",
+   "map": "c5m2_park",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797397829974,
-   "elapsed_ms": 2215
+   "checked_at_ms": 1797437238091,
+   "elapsed_ms": 1941
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797397834763,
-   "elapsed_ms": 4788
+   "checked_at_ms": 1797437243409,
+   "elapsed_ms": 5317
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797397846976,
+   "checked_at_ms": 1797437255622,
    "elapsed_ms": 12212
   },
   {
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797397859188,
-   "elapsed_ms": 12211
+   "checked_at_ms": 1797437267834,
+   "elapsed_ms": 12212
   },
   {
    "name": "高抗",
@@ -122,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797397871401,
+   "checked_at_ms": 1797437280047,
    "elapsed_ms": 12212
   },
   {
@@ -141,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797397883614,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1797437292260,
+   "elapsed_ms": 12213
   }
  ]
 }
