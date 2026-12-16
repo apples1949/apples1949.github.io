@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T11:24:34Z",
- "generated_at_ms": 1797333874116,
+ "generated_at": "2026-12-16T05:11:23Z",
+ "generated_at_ms": 1797397883614,
  "refresh_minutes": 10,
- "runner": "49528722640",
+ "runner": "49724163311",
  "online": 2,
  "total": 7,
  "sources": [
@@ -26,14 +26,14 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797333819112,
-   "elapsed_ms": 907
+   "checked_at_ms": 1797397827759,
+   "elapsed_ms": 827
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
    "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c2m3_coaster",
+   "map": "c7m1_docks",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797333819977,
-   "elapsed_ms": 865
+   "checked_at_ms": 1797397829974,
+   "elapsed_ms": 2215
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797333825266,
-   "elapsed_ms": 5289
+   "checked_at_ms": 1797397834763,
+   "elapsed_ms": 4788
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797333837479,
+   "checked_at_ms": 1797397846976,
    "elapsed_ms": 12212
   },
   {
@@ -103,7 +103,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797333849690,
+   "checked_at_ms": 1797397859188,
    "elapsed_ms": 12211
   },
   {
@@ -122,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797333861903,
+   "checked_at_ms": 1797397871401,
    "elapsed_ms": 12212
   },
   {
@@ -141,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797333874116,
+   "checked_at_ms": 1797397883614,
    "elapsed_ms": 12212
   }
  ]
