@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T00:21:14Z",
- "generated_at_ms": 1797639674797,
+ "generated_at": "2026-12-19T05:38:50Z",
+ "generated_at_ms": 1797658730946,
  "refresh_minutes": 10,
- "runner": "50417240601",
+ "runner": "50449865548",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,7 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c2m1_highway",
+   "map": "c2m2_fairgrounds",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,8 +26,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797639619830,
-   "elapsed_ms": 968
+   "checked_at_ms": 1797658676025,
+   "elapsed_ms": 2101
   },
   {
    "name": "2服",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797639620737,
-   "elapsed_ms": 906
+   "checked_at_ms": 1797658676985,
+   "elapsed_ms": 960
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797639625946,
-   "elapsed_ms": 5209
+   "checked_at_ms": 1797658682095,
+   "elapsed_ms": 5109
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797639638159,
+   "checked_at_ms": 1797658694308,
    "elapsed_ms": 12213
   },
   {
@@ -103,7 +103,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797639650371,
+   "checked_at_ms": 1797658706521,
    "elapsed_ms": 12212
   },
   {
@@ -122,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797639662584,
+   "checked_at_ms": 1797658718734,
    "elapsed_ms": 12212
   },
   {
@@ -141,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797639674797,
+   "checked_at_ms": 1797658730946,
    "elapsed_ms": 12212
   }
  ]
