@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T19:38:24Z",
- "generated_at_ms": 1797709104969,
+ "generated_at": "2026-12-19T22:34:06Z",
+ "generated_at_ms": 1797719646113,
  "refresh_minutes": 10,
- "runner": "50530779266",
+ "runner": "50548397034",
  "online": 2,
  "total": 7,
  "sources": [
@@ -15,16 +15,6 @@
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
    "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
-   "players": 2,
-   "max_players": 0,
-   "players_list": [
-    {
-     "name": "Ellis"
-    },
-    {
-     "name": "Coach"
-    }
-   ],
    "ok": true,
    "source": "rcon",
    "folder": "left4dead2",
@@ -33,9 +23,11 @@
    "passworded": false,
    "ping": null,
    "vac": null,
+   "players_list": [],
    "bots": 0,
-   "checked_at_ms": 1797709050065,
-   "elapsed_ms": 772
+   "max_players": 0,
+   "checked_at_ms": 1797719591362,
+   "elapsed_ms": 633
   },
   {
    "name": "2服",
@@ -54,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797709050907,
-   "elapsed_ms": 841
+   "checked_at_ms": 1797719592001,
+   "elapsed_ms": 639
   },
   {
    "name": "3服",
@@ -73,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797709056121,
-   "elapsed_ms": 5214
+   "checked_at_ms": 1797719597260,
+   "elapsed_ms": 5259
   },
   {
    "name": "4服",
@@ -92,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797709068334,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1797719609473,
+   "elapsed_ms": 12213
   },
   {
    "name": "5服",
@@ -111,7 +103,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797709080547,
+   "checked_at_ms": 1797719621687,
    "elapsed_ms": 12213
   },
   {
@@ -130,8 +122,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797709092756,
-   "elapsed_ms": 12208
+   "checked_at_ms": 1797719633900,
+   "elapsed_ms": 12213
   },
   {
    "name": "高抗2",
@@ -149,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797709104969,
+   "checked_at_ms": 1797719646113,
    "elapsed_ms": 12213
   }
  ]
