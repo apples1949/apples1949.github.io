@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T22:34:06Z",
- "generated_at_ms": 1797719646113,
+ "generated_at": "2026-12-20T01:26:30Z",
+ "generated_at_ms": 1797729990154,
  "refresh_minutes": 10,
- "runner": "50548397034",
+ "runner": "50564790445",
  "online": 2,
  "total": 7,
  "sources": [
@@ -26,13 +26,13 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797719591362,
-   "elapsed_ms": 633
+   "checked_at_ms": 1797729934496,
+   "elapsed_ms": 832
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
-   "server_name": "抽象进阶包抗服2服[进阶包抗]",
+   "server_name": "苹果果的抽象进阶包抗服[进阶包抗]",
    "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797719592001,
-   "elapsed_ms": 639
+   "checked_at_ms": 1797729936323,
+   "elapsed_ms": 1827
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797719597260,
-   "elapsed_ms": 5259
+   "checked_at_ms": 1797729941303,
+   "elapsed_ms": 4979
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797719609473,
+   "checked_at_ms": 1797729953516,
    "elapsed_ms": 12213
   },
   {
@@ -103,7 +103,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797719621687,
+   "checked_at_ms": 1797729965729,
    "elapsed_ms": 12213
   },
   {
@@ -122,8 +122,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797719633900,
-   "elapsed_ms": 12213
+   "checked_at_ms": 1797729977941,
+   "elapsed_ms": 12212
   },
   {
    "name": "高抗2",
@@ -141,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797719646113,
+   "checked_at_ms": 1797729990154,
    "elapsed_ms": 12213
   }
  ]
