@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T23:59:30Z",
- "generated_at_ms": 1797811170680,
+ "generated_at": "2026-12-21T05:18:02Z",
+ "generated_at_ms": 1797830282258,
  "refresh_minutes": 10,
- "runner": "50697769366",
+ "runner": "50734007580",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,7 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c2m1_highway",
+   "map": "c2m4_barns",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,8 +26,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797811115941,
-   "elapsed_ms": 755
+   "checked_at_ms": 1797830226767,
+   "elapsed_ms": 907
   },
   {
    "name": "2服",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797811116787,
-   "elapsed_ms": 845
+   "checked_at_ms": 1797830228548,
+   "elapsed_ms": 1781
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797811121831,
-   "elapsed_ms": 5043
+   "checked_at_ms": 1797830233406,
+   "elapsed_ms": 4858
   },
   {
    "name": "4服",
@@ -84,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797811134043,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1797830245619,
+   "elapsed_ms": 12213
   },
   {
    "name": "5服",
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797811146254,
-   "elapsed_ms": 12211
+   "checked_at_ms": 1797830257832,
+   "elapsed_ms": 12212
   },
   {
    "name": "高抗",
@@ -122,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797811158467,
+   "checked_at_ms": 1797830270045,
    "elapsed_ms": 12212
   },
   {
@@ -141,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797811170680,
+   "checked_at_ms": 1797830282258,
    "elapsed_ms": 12212
   }
  ]
