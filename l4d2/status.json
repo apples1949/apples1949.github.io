@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T17:29:39Z",
- "generated_at_ms": 1797960579085,
+ "generated_at": "2026-12-22T22:23:26Z",
+ "generated_at_ms": 1797978206143,
  "refresh_minutes": 10,
- "runner": "51123169216",
+ "runner": "51185362311",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,7 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c1m1_hotel",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -26,14 +26,14 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797960524678,
-   "elapsed_ms": 707
+   "checked_at_ms": 1797978150810,
+   "elapsed_ms": 973
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
    "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c2m4_barns",
+   "map": "c5m1_waterfront",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1797960525385,
-   "elapsed_ms": 706
+   "checked_at_ms": 1797978151842,
+   "elapsed_ms": 1031
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797960530234,
-   "elapsed_ms": 4849
+   "checked_at_ms": 1797978157297,
+   "elapsed_ms": 5455
   },
   {
    "name": "4服",
@@ -84,7 +84,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797960542447,
+   "checked_at_ms": 1797978169510,
    "elapsed_ms": 12213
   },
   {
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797960554659,
-   "elapsed_ms": 12211
+   "checked_at_ms": 1797978181721,
+   "elapsed_ms": 12210
   },
   {
    "name": "高抗",
@@ -122,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797960566872,
+   "checked_at_ms": 1797978193934,
    "elapsed_ms": 12213
   },
   {
@@ -141,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1797960579085,
-   "elapsed_ms": 12213
+   "checked_at_ms": 1797978206143,
+   "elapsed_ms": 12209
   }
  ]
 }
