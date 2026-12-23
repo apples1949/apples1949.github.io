@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T16:45:01Z",
- "generated_at_ms": 1798044301337,
+ "generated_at": "2026-12-23T21:39:57Z",
+ "generated_at_ms": 1798061997999,
  "refresh_minutes": 10,
- "runner": "51385234376",
+ "runner": "51444228849",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,15 +13,8 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c2m2_fairgrounds",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
-   "players": 1,
-   "max_players": 0,
-   "players_list": [
-    {
-     "name": "Jockey"
-    }
-   ],
    "ok": true,
    "source": "rcon",
    "folder": "left4dead2",
@@ -30,9 +23,11 @@
    "passworded": false,
    "ping": null,
    "vac": null,
+   "players_list": [],
    "bots": 0,
-   "checked_at_ms": 1798044246080,
-   "elapsed_ms": 1059
+   "max_players": 0,
+   "checked_at_ms": 1798061942547,
+   "elapsed_ms": 959
   },
   {
    "name": "2服",
@@ -51,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1798044247028,
-   "elapsed_ms": 947
+   "checked_at_ms": 1798061943603,
+   "elapsed_ms": 1055
   },
   {
    "name": "3服",
@@ -70,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798044252490,
-   "elapsed_ms": 5462
+   "checked_at_ms": 1798061949150,
+   "elapsed_ms": 5546
   },
   {
    "name": "4服",
@@ -89,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798044264702,
-   "elapsed_ms": 12211
+   "checked_at_ms": 1798061961363,
+   "elapsed_ms": 12213
   },
   {
    "name": "5服",
@@ -108,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798044276915,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1798061973573,
+   "elapsed_ms": 12210
   },
   {
    "name": "高抗",
@@ -127,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798044289128,
+   "checked_at_ms": 1798061985786,
    "elapsed_ms": 12212
   },
   {
@@ -146,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798044301337,
-   "elapsed_ms": 12209
+   "checked_at_ms": 1798061997999,
+   "elapsed_ms": 12213
   }
  ]
 }
