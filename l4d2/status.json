@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T08:41:35Z",
- "generated_at_ms": 1798360895174,
+ "generated_at": "2026-12-27T15:44:59Z",
+ "generated_at_ms": 1798386299415,
  "refresh_minutes": 10,
- "runner": "52082816276",
+ "runner": "52132175679",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,8 +13,18 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c5m2_park",
+   "map": "c1m1_hotel",
    "version": "2.2.4.3 10097 secure  (unknown)",
+   "players": 2,
+   "max_players": 0,
+   "players_list": [
+    {
+     "name": "Coach"
+    },
+    {
+     "name": "Nick"
+    }
+   ],
    "ok": true,
    "source": "rcon",
    "folder": "left4dead2",
@@ -23,17 +33,15 @@
    "passworded": false,
    "ping": null,
    "vac": null,
-   "players_list": [],
    "bots": 0,
-   "max_players": 0,
-   "checked_at_ms": 1798360839986,
-   "elapsed_ms": 962
+   "checked_at_ms": 1798386243392,
+   "elapsed_ms": 1837
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
    "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c5m4_quarter",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -46,8 +54,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1798360840944,
-   "elapsed_ms": 958
+   "checked_at_ms": 1798386245796,
+   "elapsed_ms": 2404
   },
   {
    "name": "3服",
@@ -65,8 +73,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798360846323,
-   "elapsed_ms": 5379
+   "checked_at_ms": 1798386250564,
+   "elapsed_ms": 4768
   },
   {
    "name": "4服",
@@ -84,7 +92,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798360858536,
+   "checked_at_ms": 1798386262777,
    "elapsed_ms": 12212
   },
   {
@@ -103,7 +111,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798360870749,
+   "checked_at_ms": 1798386274990,
    "elapsed_ms": 12212
   },
   {
@@ -122,7 +130,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798360882961,
+   "checked_at_ms": 1798386287203,
    "elapsed_ms": 12212
   },
   {
@@ -141,7 +149,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798360895174,
+   "checked_at_ms": 1798386299415,
    "elapsed_ms": 12212
   }
  ]
