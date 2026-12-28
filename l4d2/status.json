@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T00:02:30Z",
- "generated_at_ms": 1798416150480,
+ "generated_at": "2026-12-28T06:12:39Z",
+ "generated_at_ms": 1798438359772,
  "refresh_minutes": 10,
- "runner": "52191856507",
+ "runner": "52237391893",
  "online": 2,
  "total": 7,
  "sources": [
@@ -26,14 +26,14 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1798416095786,
-   "elapsed_ms": 954
+   "checked_at_ms": 1798438304658,
+   "elapsed_ms": 720
   },
   {
    "name": "2服",
    "addr": "1.15.62.95:27015",
    "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c2m1_highway",
+   "map": "c3m1_plankcountry",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -46,8 +46,8 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1798416096782,
-   "elapsed_ms": 995
+   "checked_at_ms": 1798438306088,
+   "elapsed_ms": 1429
   },
   {
    "name": "3服",
@@ -65,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798416101634,
-   "elapsed_ms": 4851
+   "checked_at_ms": 1798438310926,
+   "elapsed_ms": 4838
   },
   {
    "name": "4服",
@@ -84,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798416113846,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1798438323135,
+   "elapsed_ms": 12209
   },
   {
    "name": "5服",
@@ -103,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798416126054,
-   "elapsed_ms": 12208
+   "checked_at_ms": 1798438335348,
+   "elapsed_ms": 12213
   },
   {
    "name": "高抗",
@@ -122,8 +122,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798416138267,
-   "elapsed_ms": 12212
+   "checked_at_ms": 1798438347560,
+   "elapsed_ms": 12211
   },
   {
    "name": "高抗2",
@@ -141,7 +141,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798416150480,
+   "checked_at_ms": 1798438359772,
    "elapsed_ms": 12212
   }
  ]
