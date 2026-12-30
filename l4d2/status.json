@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T10:28:10Z",
- "generated_at_ms": 1798626490766,
+ "generated_at": "2026-12-30T17:56:43Z",
+ "generated_at_ms": 1798653403142,
  "refresh_minutes": 10,
- "runner": "52730730274",
+ "runner": "52807363471",
  "online": 2,
  "total": 7,
  "sources": [
@@ -13,35 +13,7 @@
    "name": "1服",
    "addr": "1.15.122.209:27015",
    "server_name": "抽象进阶包抗服1服[进阶包抗]",
-   "map": "c5m1_waterfront",
-   "version": "2.2.4.3 10097 secure  (unknown)",
-   "players": 2,
-   "max_players": 0,
-   "players_list": [
-    {
-     "name": "Ellis"
-    },
-    {
-     "name": "Rochelle"
-    }
-   ],
-   "ok": true,
-   "source": "rcon",
-   "folder": "left4dead2",
-   "game": "Left 4 Dead 2",
-   "appid": 550,
-   "passworded": false,
-   "ping": null,
-   "vac": null,
-   "bots": 0,
-   "checked_at_ms": 1798626436319,
-   "elapsed_ms": 1909
-  },
-  {
-   "name": "2服",
-   "addr": "1.15.62.95:27015",
-   "server_name": "抽象进阶包抗服2服[进阶包抗]",
-   "map": "c2m2_fairgrounds",
+   "map": "c2m1_highway",
    "version": "2.2.4.3 10097 secure  (unknown)",
    "ok": true,
    "source": "rcon",
@@ -54,8 +26,28 @@
    "players_list": [],
    "bots": 0,
    "max_players": 0,
-   "checked_at_ms": 1798626437083,
-   "elapsed_ms": 763
+   "checked_at_ms": 1798653348210,
+   "elapsed_ms": 751
+  },
+  {
+   "name": "2服",
+   "addr": "1.15.62.95:27015",
+   "server_name": "抽象进阶包抗服2服[进阶包抗]",
+   "map": "c2m1_highway",
+   "version": "2.2.4.3 10097 secure  (unknown)",
+   "ok": true,
+   "source": "rcon",
+   "folder": "left4dead2",
+   "game": "Left 4 Dead 2",
+   "appid": 550,
+   "passworded": false,
+   "ping": null,
+   "vac": null,
+   "players_list": [],
+   "bots": 0,
+   "max_players": 0,
+   "checked_at_ms": 1798653349426,
+   "elapsed_ms": 1215
   },
   {
    "name": "3服",
@@ -73,8 +65,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798626441919,
-   "elapsed_ms": 4836
+   "checked_at_ms": 1798653354290,
+   "elapsed_ms": 4864
   },
   {
    "name": "4服",
@@ -92,8 +84,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798626454130,
-   "elapsed_ms": 12211
+   "checked_at_ms": 1798653366503,
+   "elapsed_ms": 12213
   },
   {
    "name": "5服",
@@ -111,8 +103,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798626466341,
-   "elapsed_ms": 12210
+   "checked_at_ms": 1798653378716,
+   "elapsed_ms": 12212
   },
   {
    "name": "高抗",
@@ -130,7 +122,7 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798626478554,
+   "checked_at_ms": 1798653390929,
    "elapsed_ms": 12213
   },
   {
@@ -149,8 +141,8 @@
    "players_list": [],
    "vac": false,
    "version": "",
-   "checked_at_ms": 1798626490766,
-   "elapsed_ms": 12211
+   "checked_at_ms": 1798653403142,
+   "elapsed_ms": 12213
   }
  ]
 }
